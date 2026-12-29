@@ -1,0 +1,83 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akhil Reddy Peddabavi | Cyber security and software</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121735;--fg:#eaf0ff;--card:#ffffff0f;--line:#ffffff22;--a:#5ee7df;--b:#ffb547;color-scheme:dark}
+[data-theme=light]{--bg:#eef2fc;--fg:#141a3a;--card:#fffc;--line:#141a3a22;--a:#08756f;--b:#9a5800;color-scheme:light}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:radial-gradient(60vw 50vh at 90% 0,#6a4cff33,transparent),radial-gradient(50vw 50vh at 0 60%,#5ee7df22,transparent),var(--bg);color:var(--fg);font:16px/1.6 'Instrument Sans',sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}h1{font-size:clamp(2.6rem,8vw,5.5rem)}h2{font-size:2.2rem;margin-bottom:24px}
+nav{position:sticky;top:10px;z-index:5;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;max-width:720px;margin:10px auto;padding:10px 18px;border:1px solid var(--line);border-radius:30px;backdrop-filter:blur(14px)}
+a{color:inherit;text-decoration:none}button,.btn{font:600 15px 'Instrument Sans',sans-serif;border:1px solid var(--line);background:var(--card);color:inherit;padding:8px 18px;border-radius:30px;cursor:pointer;display:inline-block}
+.btn.p{background:var(--b);color:var(--bg);border:0}
+section{max-width:1040px;margin:auto;padding:70px 20px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.5}
+.photo{perspective:900px}.photo img{width:100%;max-width:340px;display:block;margin:auto;border-radius:200px 200px 24px 24px;box-shadow:0 30px 60px #0007,-14px 14px 0 var(--a)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:radial-gradient(240px at var(--x,-200px) var(--y,-200px),#5ee7df30,transparent),var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .15s}
+.card h3{margin-bottom:8px}.card small{color:var(--a)}ul{padding-left:18px}
+input,textarea{width:100%;padding:12px;margin-bottom:12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:inherit;font:inherit}
+.cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px;border:2px solid var(--a);border-radius:50%;pointer-events:none;z-index:9;transition:transform .08s,width .2s,height .2s,margin .2s;display:none}
+.cur.on{width:60px;height:60px;margin:-30px;background:#5ee7df22}
+.js .rv{opacity:0;transform:translateY(40px) rotateX(-25deg);transition:opacity .5s,transform .5s}.js .rv.show{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none}}
+@media(pointer:fine){.cur{display:block}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.cur,canvas{display:none}}
+</style></head><body><div class="cur"></div>
+<nav><a href="#skills">Skills</a><a href="#tools">Tools</a><a href="#about">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<a class="btn p" href="assets/resume.pdf" download="Akhil_Reddy_CV.pdf">Download resume</a><button id="mode">Light / dark</button></nav>
+
+<section class="hero"><canvas></canvas><div><h1>Akhil Reddy Peddabavi</h1>
+<p style="font-size:1.25rem;margin:18px 0">Cyber security professional with 6.5 years at Infosys, now studying ICT and Software Engineering at Metropolia.</p>
+<a class="btn p" href="#contact">Ask me a question</a> <a class="btn" href="#projects">See projects</a></div>
+<div class="photo"><img class="tilt" src="assets/photo.jpg" alt="Akhil Reddy Peddabavi"></div></section>
+
+<section id="skills"><h2>Skills</h2><div class="grid"><div class="card rv"><h3>SOC monitoring</h3>Alert triage and root cause analysis</div><div class="card rv"><h3>Incident response</h3>Tickets and resolution within SLA</div><div class="card rv"><h3>SIEM onboarding</h3>Bringing applications into Splunk</div><div class="card rv"><h3>SOX control testing</h3>Access, change and incident checks</div><div class="card rv"><h3>OS hardening</h3>Hardening standards</div><div class="card rv"><h3>Routing and switching</h3>Networking fundamentals</div></div></section>
+
+<section id="tools"><h2>Tools</h2><div class="grid"><div class="card rv"><h3>Splunk</h3>SIEM monitoring and use cases</div><div class="card rv"><h3>ServiceNow</h3>Incidents and change records</div><div class="card rv"><h3>Jira</h3>Ticket tracking</div><div class="card rv"><h3>IT360</h3>IT service management</div><div class="card rv"><h3>GNS3</h3>Network simulation</div><div class="card rv"><h3>MS Excel</h3>Trackers and documentation</div></div></section>
+
+<section id="about"><h2>Education and awards</h2><div class="grid"><div class="card tilt"><h3>Education</h3>Metropolia UAS, ICT Software Engineering diploma, 2026 to present<br>B.E. (ECE), CBIT, 2013–2017, GPA 7.29</div><div class="card tilt"><h3>Languages and awards</h3>English, Hindi, Telugu, Finnish (2/5)<br>INSTA Award, Star Player of the team</div></div></section>
+
+<section id="experience"><h2>Experience at Infosys</h2><p style="margin-bottom:20px">Senior Associate Consultant, June 2017 to February 2024</p><div class="grid">
+<div class="card tilt"><h3>British American Tobacco</h3><small>Aug 2022 – Aug 2023</small><ul><li>Final readiness checks for SOX controls</li><li>Verified access, change, incident and release records</li><li>Documented failures and remediation plans</li></ul></div>
+<div class="card tilt"><h3>Novartis</h3><small>Sept 2019 – Aug 2022</small><ul><li>Supported onboarding applications to Splunk SIEM</li><li>Tracked tickets, exceptions and open shares</li><li>Helped build monthly dashboards</li></ul></div>
+<div class="card tilt"><h3>REI</h3><small>Jun 2017 – Dec 2018</small><ul><li>L1 SOC analyst monitoring Splunk alerts</li><li>Root cause analysis and incident tickets within SLA</li><li>Suggested use case tuning</li></ul></div></div></section>
+
+<section id="projects"><h2>Metropolia projects</h2><div class="grid" id="list"></div></section>
+
+<section id="contact" style="max-width:640px"><h2>Contact me</h2>
+<form id="f"><input name="name" placeholder="Your name" required><input name="email" type="email" placeholder="Your email" required><textarea name="message" rows="5" placeholder="Your question" required></textarea>
+<button class="btn p">Send question</button><p id="st" role="status"></p></form>
+<p><a href="mailto:akhilpeddabavi@gmail.com">akhilpeddabavi@gmail.com</a><br>+358 41 496 7941<br>+91 89779 94366</p></section>
+
+<script>
+const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let cfg={};
+$('#mode').onclick=()=>{const r=document.documentElement;r.dataset.theme=r.dataset.theme?'':'light'};
+const cur=$('.cur');
+addEventListener('pointermove',e=>{cur.style.transform=`translate(${e.clientX}px,${e.clientY}px)`;cur.classList.toggle('on',!!e.target.closest('a,button'))});
+function tilt(el){el.onpointermove=e=>{if(still)return;const r=el.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;el.style.setProperty('--x',x+'px');el.style.setProperty('--y',y+'px');el.style.transform=`perspective(800px) rotateY(${(x/r.width-.5)*12}deg) rotateX(${(.5-y/r.height)*12}deg)`};el.onpointerleave=()=>el.style.transform=''}
+document.querySelectorAll('.tilt').forEach(tilt);
+function card(p){const c=document.createElement('div');c.className='card';const add=(t,v)=>{const n=document.createElement(t);n.textContent=v||'';c.append(n);return n};
+add('h3',p.name);add('p',p.description);
+for(const[k,l]of[['github','View code'],['live','Open live app']])if(/^https:\/\//.test(p[k]||'')){const a=add('a',l);a.href=p[k];a.target='_blank';a.rel='noopener';a.className='btn';a.style.margin='12px 8px 0 0'}
+tilt(c);$('#list').append(c)}
+(async()=>{const get=u=>fetch(u).then(r=>r.ok?r.json():Promise.reject()),safe=u=>get(u).catch(()=>null);
+cfg=await safe('data/config.json')||{};let all=await safe('data/projects.json')||[];
+if(cfg.githubUser){const repos=await safe(`https://api.github.com/users/${cfg.githubUser}/repos?per_page=100&sort=updated`)||[];
+for(const r of repos)if((r.topics||[]).includes(cfg.topic)&&!all.some(p=>p.github===r.html_url))all.push({name:r.name,description:r.description,github:r.html_url,live:r.homepage})}
+all.forEach(card);if(!all.length)$('#list').textContent='Projects are coming soon.'})();
+$('#f').onsubmit=async e=>{e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));
+if(!cfg.web3formsKey){location.href=`mailto:akhilpeddabavi@gmail.com?subject=${encodeURIComponent('Question from '+d.name)}&body=${encodeURIComponent(d.message+'\n\n'+d.email)}`;return}
+$('#st').textContent='Sending…';
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,access_key:cfg.web3formsKey,subject:'Portfolio question from '+d.name})});if(!(await r.json()).success)throw 0;f.reset();$('#st').textContent='Question sent.'}catch{$('#st').textContent='Not sent. Please email me directly using the address below.'}};
+const cv=$('canvas'),g=cv.getContext('2d'),pts=Array.from({length:140},(_,i)=>{const y=1-i/69.5,r=Math.sqrt(1-y*y),a=i*2.4;return[Math.cos(a)*r,y,Math.sin(a)*r]});
+(function draw(t=0){const w=cv.width=cv.offsetWidth,h=cv.height=cv.offsetHeight,R=Math.min(w,h)*.48,c=Math.cos(t/6000),s=Math.sin(t/6000);g.fillStyle='#5ee7df';
+for(const[x,y,z]of pts){const X=x*c-z*s,Z=x*s+z*c,k=2.5/(2.5-Z);g.beginPath();g.arc(w*.72+X*R*k*.8,h/2+y*R*k*.8,1.6*k,0,7);g.fill()}
+if(!still)requestAnimationFrame(draw)})();
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.filter(e=>e.isIntersecting).forEach((e,i)=>{io.unobserve(e.target);setTimeout(()=>{e.target.classList.add('show');setTimeout(()=>{e.target.classList.remove('rv','show');tilt(e.target)},600)},i*250)}),{threshold:.4});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script></body></html>
